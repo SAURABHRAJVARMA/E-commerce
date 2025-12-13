@@ -39,12 +39,13 @@ This follows a **star-schema design**, enabling efficient analysis.
 ---
 
 ## 📈 Key KPIs
-The dashboard includes the following KPIs:
 - Total Sales
 - Total Profit
-- Total Orders
-- Total Customers
-- Profit Margin (%)
+- Total Quantity Sold
+- Average Order Value (AOV)
+
+## 📊 Dashboard Preview
+![E-commerce Sales Dashboard](dashboard.png)
 
 ---
 
